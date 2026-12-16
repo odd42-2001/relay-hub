@@ -1,0 +1,14 @@
+# 构建产物
+/build/
+/dist/
+*.apk
+*.idsig
+*.class
+*.dex
+
+# 签名密钥（build.sh 首次运行会自动生成一个本地密钥）
+/keys/
+*.jks
+*.keystore
+
+.DS_Store

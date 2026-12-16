@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 自适应图标背景：中心偏上略亮的深蓝径向渐变，边缘压暗，避免大面积死黑 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="radial"
+        android:centerX="0.5"
+        android:centerY="0.44"
+        android:gradientRadius="70%p"
+        android:startColor="#2C648F"
+        android:centerColor="#173A52"
+        android:endColor="#0B1723" />
+</shape>
